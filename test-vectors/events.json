@@ -1,0 +1,32 @@
+{
+  "valid": [
+    {
+      "version": "0.1",
+      "id": "evt-1",
+      "origin": "https://a.example",
+      "audience": "https://bot.example",
+      "type": "command.invoke",
+      "data": {
+        "name": "ping"
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "version": "0.2",
+      "id": "evt-1",
+      "origin": "https://a.example",
+      "audience": "https://bot.example",
+      "type": "command.invoke",
+      "data": {}
+    },
+    {
+      "version": "0.1",
+      "id": "evt-1",
+      "origin": "http://a.example",
+      "audience": "https://bot.example",
+      "type": "command.invoke",
+      "data": {}
+    }
+  ]
+}
